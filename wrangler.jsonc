@@ -4,9 +4,12 @@
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "withered-sound-bbb3",
+	"name": "hadith",
 	"main": "src/index.ts",
 	"compatibility_date": "2025-12-05",
+    "compatibility_flags": [
+    "nodejs_compat"
+    ],
 	"observability": {
 		"enabled": true
 	},
@@ -40,11 +43,4 @@
 	 * https://developers.cloudflare.com/workers/wrangler/configuration/#service-bindings
 	 */
 	// "services": [{ "binding": "MY_SERVICE", "service": "my-service" }]
-	"workflows": [
-		{
-			"name": "workflows-hello-world",
-			"binding": "MY_WORKFLOW",
-			"class_name": "MyWorkflow"
-		}
-	]
 }
